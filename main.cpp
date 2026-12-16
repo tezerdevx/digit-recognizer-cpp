@@ -280,7 +280,7 @@ void playWithCanvas(NeuralNetwork& neuralNetwork)
 
 int main()
 {
-    std::cout << "\033[36m\televen.cpp presents...\033[0m\n\n";
+    std::cout << "\033[36m\ttezerdev presents...\033[0m\n\n";
 
     NeuralNetwork neuralNetwork{ 400, 100, 10, 0.3f };
     
